@@ -1,8 +1,8 @@
 function Header(props) {
   return (
-    <header>
-      <h1 className="text-4xl font-bold">{props.heading}</h1>
-    </header>
+    <div>
+      <h2 className="text-xl font-bold">{props.heading}</h2>
+    </div>
   );
 }
 
