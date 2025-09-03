@@ -1,9 +1,9 @@
 function Part(props) {
   return (
-    <div className="flex">
-      <span className="min-w-[200px]">{props.part}</span>
-      <span>{props.exercises}</span>
-    </div>
+    <tr className="[&>*]:p-2">
+      <th className="bg-indigo-300 text-left">{props.part}</th>
+      <td className="bg-indigo-200 text-right">{props.exercises} exercises</td>
+    </tr>
   );
 }
 

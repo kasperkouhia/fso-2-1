@@ -47,7 +47,8 @@ function App() {
   ];
 
   return (
-    <div>
+    <div className="m-4 flex flex-col gap-2">
+      <h1 className="text-4xl font-bold">Course information</h1>
       {courses.map((course, index) => (
         <Course key={`course-${index}`} course={course} />
       ))}
